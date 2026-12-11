@@ -1,9 +1,3 @@
-# Tríade Studio para Android
+# Tríade Studio
 
-Página de download do app **Tríade Studio** para Android.
-
-**[Baixar o app (triade-studio.apk)](https://github.com/maurynnnn/triade-studio-app/raw/main/triade-studio.apk)**
-
-Depois de baixar, abra o arquivo e permita a instalação se o celular pedir. Para entrar no app, use o link de convite que você recebeu.
-
-O app recebe as atualizações sozinho. Este repositório guarda só os arquivos de instalação.
+O app Android agora é baixado pelo próprio Tríade Studio, só com convite válido.
